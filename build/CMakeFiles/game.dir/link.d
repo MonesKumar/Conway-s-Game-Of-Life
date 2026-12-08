@@ -2,7 +2,7 @@ game: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
-  CMakeFiles/game.dir/main.cpp.o \
+  CMakeFiles/game.dir/src/main.cpp.o \
   /usr/local/lib/libraylib.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libGL.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libpthread.a \
@@ -45,7 +45,7 @@ game: \
 
 /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
-CMakeFiles/game.dir/main.cpp.o:
+CMakeFiles/game.dir/src/main.cpp.o:
 
 /usr/local/lib/libraylib.a:
 
