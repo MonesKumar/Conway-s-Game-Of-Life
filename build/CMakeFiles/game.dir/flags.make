@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = 
+CXX_INCLUDES = -I"/home/moku/Documents/cpp_projects/conways game of life/include"
 
 CXX_FLAGS = 
 

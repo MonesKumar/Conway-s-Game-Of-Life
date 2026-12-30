@@ -1,12 +1,20 @@
 cmake_minimum_required(VERSION 3.15)
-project(ConwaysGameOfLife CXX)
+project(ConwaysGameOfLife LANGUAGES CXX)
 
-# Tell CMake where 'sudo make install' put raylib
-include_directories(/usr/local/include)
-link_directories(/usr/local/lib)
+add_executable(game
+    src/main.cpp
+    src/grid.cpp
+)
 
-# Build your executable
-add_executable(game src/main.cpp)
+target_include_directories(game PRIVATE
+    /usr/local/include
+    ${CMAKE_SOURCE_DIR}/include
+)
 
-# Link the installed raylib library and Linux system dependencies
-target_link_libraries(game raylib GL m pthread dl rt X11)
+target_link_directories(game PRIVATE
+    /usr/local/lib
+)
+
+target_link_libraries(game PRIVATE
+    raylib GL m pthread dl rt X11
+)
