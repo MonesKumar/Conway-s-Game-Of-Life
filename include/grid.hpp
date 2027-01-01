@@ -12,4 +12,6 @@ class Grid{
         int countNeighbours(int row, int col);
         void setState(int row, int col, bool state);
         bool isAlive(int row, int col);
+        int getRows();
+        int getCols();
 };

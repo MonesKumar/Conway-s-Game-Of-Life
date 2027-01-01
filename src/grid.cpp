@@ -12,12 +12,22 @@ Grid::Grid(int r, int c, int cellSize) : rows(r), cols(c), cellSize(cellSize), c
 bool Grid :: isAlive(int row, int col){if(cell[row][col]) return true;
 else return false;}
 
+int Grid :: getRows(){
+    return rows;
+}
+
+int Grid :: getCols(){
+    return cols;
+}
+
+
+
 void Grid :: drawGrid(){
     int r = 0;
     int c = 0;
     for(int i = 0; i < rows; i++){
         for(int j = 0; j < cols; j++){
-            DrawRectangle(i*cellSize, j*cellSize, cellSize - 1, cellSize - 1, isAlive(i, j) ? GREEN : WHITE);
+            DrawRectangle(i*cellSize, j*cellSize, cellSize - 1, cellSize - 1, isAlive(i, j) ? Color{0, 255, 0, 255} : Color{55, 55, 55, 255});
         }
     }
 

@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/moku/Documents/cpp_projects/conways game of life/src/grid.cpp" "CMakeFiles/game.dir/src/grid.cpp.o" "gcc" "CMakeFiles/game.dir/src/grid.cpp.o.d"
   "/home/moku/Documents/cpp_projects/conways game of life/src/main.cpp" "CMakeFiles/game.dir/src/main.cpp.o" "gcc" "CMakeFiles/game.dir/src/main.cpp.o.d"
+  "/home/moku/Documents/cpp_projects/conways game of life/src/simulate.cpp" "CMakeFiles/game.dir/src/simulate.cpp.o" "gcc" "CMakeFiles/game.dir/src/simulate.cpp.o.d"
   "" "game" "gcc" "CMakeFiles/game.dir/link.d"
   )
 

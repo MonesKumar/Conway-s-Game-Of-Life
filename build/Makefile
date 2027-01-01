@@ -177,6 +177,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/simulate.o: src/simulate.cpp.o
+.PHONY : src/simulate.o
+
+# target to build an object file
+src/simulate.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/simulate.cpp.o
+.PHONY : src/simulate.cpp.o
+
+src/simulate.i: src/simulate.cpp.i
+.PHONY : src/simulate.i
+
+# target to preprocess a source file
+src/simulate.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/simulate.cpp.i
+.PHONY : src/simulate.cpp.i
+
+src/simulate.s: src/simulate.cpp.s
+.PHONY : src/simulate.s
+
+# target to generate assembly for a file
+src/simulate.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/game.dir/build.make CMakeFiles/game.dir/src/simulate.cpp.s
+.PHONY : src/simulate.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -192,6 +216,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/simulate.o"
+	@echo "... src/simulate.i"
+	@echo "... src/simulate.s"
 .PHONY : help
 
 

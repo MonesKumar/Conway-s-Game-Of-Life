@@ -4,6 +4,7 @@ project(ConwaysGameOfLife LANGUAGES CXX)
 add_executable(game
     src/main.cpp
     src/grid.cpp
+    src/simulate.cpp
 )
 
 target_include_directories(game PRIVATE

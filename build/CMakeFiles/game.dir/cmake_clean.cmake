@@ -4,6 +4,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/game.dir/src/grid.cpp.o.d"
   "CMakeFiles/game.dir/src/main.cpp.o"
   "CMakeFiles/game.dir/src/main.cpp.o.d"
+  "CMakeFiles/game.dir/src/simulate.cpp.o"
+  "CMakeFiles/game.dir/src/simulate.cpp.o.d"
   "game"
   "game.pdb"
 )
