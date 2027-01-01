@@ -37,6 +37,14 @@ void Grid :: setState(int row, int col, bool state){
     if(row >= 0 && row < rows && col < cols && col >= 0){cell[row][col] = state;}
 }
 
+void Grid :: clear(){
+    for(int i = 0; i < rows; i++){
+        for(int j = 0; j < cols; j++){
+            cell[i][j] = 0;
+        }
+    }
+}
+
 int Grid :: countNeighbours(int row, int col){
     if (row < 0 || col < 0 || row >= rows || col >= cols) return -1;
     int _count = 0;
