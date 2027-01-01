@@ -14,11 +14,12 @@ const int cells = 10;
 
 int main(){
 
-    Grid grid = Grid(cells,cells , winHeight/10);
+    Grid grid = Grid(cells,cells , winHeight/cells);
     InitWindow(winWidth, winHeight, "Sample window");
     SetTargetFPS(frameRate);
 
-
+    grid.setState(0, 0, 1);
+    grid.setState(1, 6, 1);
     //Make sure the window is not closed or esc is pressed
     while(!WindowShouldClose()){
 
