@@ -19,7 +19,8 @@ int main(){
     SetTargetFPS(frameRate);
 
     grid.setState(0, 0, 1);
-    grid.setState(1, 6, 1);
+    grid.setState(1, 0, 1);
+    grid.setState(0, 9, 1);
     //Make sure the window is not closed or esc is pressed
     while(!WindowShouldClose()){
 
@@ -27,6 +28,7 @@ int main(){
         BeginDrawing();
         ClearBackground(backgroundColor);
         grid.drawGrid();
+        std::cout << grid.countNeighbours(0, 0);
         EndDrawing();
     }
     return 0;
