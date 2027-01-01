@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+641ba4c5a1ef0b6d0d182c31a31bcb44 _deps/raylib-build/CMakeFiles/uninstall
+2e3a229c00164dd498de9ebbb27825f5 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings

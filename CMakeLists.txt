@@ -1,5 +1,16 @@
 cmake_minimum_required(VERSION 3.15)
+
 project(ConwaysGameOfLife LANGUAGES CXX)
+
+include(FetchContent)
+
+FetchContent_Declare(
+    raylib
+    GIT_REPOSITORY https://github.com/raysan5/raylib.git
+    GIT_TAG 5.5
+)
+
+FetchContent_MakeAvailable(raylib)
 
 add_executable(game
     src/main.cpp
@@ -8,14 +19,9 @@ add_executable(game
 )
 
 target_include_directories(game PRIVATE
-    /usr/local/include
     ${CMAKE_SOURCE_DIR}/include
 )
 
-target_link_directories(game PRIVATE
-    /usr/local/lib
-)
-
 target_link_libraries(game PRIVATE
-    raylib GL m pthread dl rt X11
+    raylib
 )

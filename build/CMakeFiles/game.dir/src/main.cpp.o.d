@@ -160,7 +160,8 @@ CMakeFiles/game.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/locale_facets.tcc \
  /usr/include/c++/15/bits/basic_ios.tcc \
  /usr/include/c++/15/bits/ostream.tcc /usr/include/c++/15/istream \
- /usr/include/c++/15/bits/istream.tcc /usr/local/include/raylib.h \
+ /usr/include/c++/15/bits/istream.tcc \
+ /home/moku/Documents/cpp_projects/conways\ game\ of\ life/build/_deps/raylib-src/src/raylib.h \
  /home/moku/Documents/cpp_projects/conways\ game\ of\ life/include/simulate.hpp \
  /home/moku/Documents/cpp_projects/conways\ game\ of\ life/include/grid.hpp \
  /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \

@@ -1,0 +1,14 @@
+# Target labels
+ raylib-populate
+# Source files and their labels
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate-complete.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test.rule
+/home/moku/Documents/cpp_projects/conways game of life/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update.rule

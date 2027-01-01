@@ -128,6 +128,12 @@ game: CMakeFiles/game.dir/src/grid.cpp.o
 game: CMakeFiles/game.dir/src/simulate.cpp.o
 game: CMakeFiles/game.dir/build.make
 game: CMakeFiles/game.dir/compiler_depend.ts
+game: _deps/raylib-build/raylib/libraylib.a
+game: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+game: /usr/lib/x86_64-linux-gnu/libGLX.so
+game: /usr/lib/x86_64-linux-gnu/libGLU.so
+game: /usr/lib/x86_64-linux-gnu/librt.a
+game: /usr/lib/x86_64-linux-gnu/libm.so
 game: CMakeFiles/game.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/moku/Documents/cpp_projects/conways game of life/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable game"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/game.dir/link.txt --verbose=$(VERBOSE)
